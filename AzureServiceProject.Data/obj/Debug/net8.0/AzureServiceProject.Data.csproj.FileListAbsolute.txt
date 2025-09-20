@@ -1,0 +1,15 @@
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\bin\Debug\net8.0\AzureServiceProject.Data.deps.json
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\bin\Debug\net8.0\AzureServiceProject.Data.dll
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\bin\Debug\net8.0\AzureServiceProject.Data.pdb
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\bin\Debug\net8.0\AzureServiceProject.Common.dll
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\bin\Debug\net8.0\AzureServiceProject.Common.pdb
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureServiceProject.Data.csproj.AssemblyReference.cache
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureServiceProject.Data.GeneratedMSBuildEditorConfig.editorconfig
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureServiceProject.Data.AssemblyInfoInputs.cache
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureServiceProject.Data.AssemblyInfo.cs
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureServiceProject.Data.csproj.CoreCompileInputs.cache
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureSer.BEE5BB1D.Up2Date
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureServiceProject.Data.dll
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\refint\AzureServiceProject.Data.dll
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\AzureServiceProject.Data.pdb
+E:\Selvamani\Projects\Azure Project\Azure Storage\AzureServiceProject.Data\obj\Debug\net8.0\ref\AzureServiceProject.Data.dll
